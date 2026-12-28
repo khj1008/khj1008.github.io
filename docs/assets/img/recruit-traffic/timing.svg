@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="316" viewBox="0 0 696 316" role="img" aria-labelledby="title desc">
+  <title id="title">채용 일정에 따른 요청량 변화 예시</title>
+  <desc id="desc">지원서 제출 요청은 마감 직전에 집중되고, 결과 조회 요청은 발표 안내 후 시차를 두고 집중됩니다. 실제 측정값이 아닌 설명용 그림입니다.</desc>
+  <rect x="1" y="1" width="694" height="314" rx="12" fill="#fafaf9" stroke="#e5e5e2"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="20" fill="#37352f">
+    <g font-weight="600">
+      <text x="26" y="38">지원서 제출</text>
+      <text x="26" y="186">결과 조회</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="348" y="38" fill="#116b60">접수 마감</text>
+      <text x="348" y="186" fill="#325895">합격자 발표</text>
+    </g>
+    <g text-anchor="end" font-size="18" fill="#716f68">
+      <text x="670" y="38">마감 직전 집중</text>
+      <text x="670" y="186">발표 후 집중</text>
+    </g>
+    <path d="M26 133H670M26 281H670" stroke="#cdcdc9" stroke-width="1.5"/>
+    <path d="M348 49V133M348 197V281" stroke="#8b8b87" stroke-dasharray="4 4" stroke-width="2"/>
+    <path d="M26 125C130 125 149 122 207 112S275 87 305 65S332 83 345 115Q350 128 365 128H670" fill="none" stroke="#158475" stroke-width="4" stroke-linecap="round"/>
+    <path d="M26 277H338C369 277 367 269 387 229S426 207 453 234S512 273 670 275" fill="none" stroke="#436db0" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
